@@ -83,7 +83,7 @@ dengan menyebutkan sumbernya.
 
 ## Presentasi per bab
 
-Folder `presentasi/` berisi 15 berkas PowerPoint (`Bab-NN-<judul>.pptx`), satu untuk setiap bab,
+Folder `presentasi/` berisi `00-Tentang-Buku.pptx` (pengenalan buku) dan 15 berkas PowerPoint (`Bab-NN-<judul>.pptx`), satu untuk setiap bab,
 untuk mengajar, seminar, atau belajar mandiri. Isinya diambil dari buku: peta bab, konsep dengan
 gambar asli, rumus beserta keterangannya, contoh soal, kaitan dengan sistem informasi, rangkuman,
 dan latihan. Penjelasan lengkap setiap slide ada di catatan pembicara (speaker notes).

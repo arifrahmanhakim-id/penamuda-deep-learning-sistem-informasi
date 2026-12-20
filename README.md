@@ -80,3 +80,10 @@ nomor bab. Semua data sintetis dan sengaja dibuat kecil agar dapat dilatih di la
 
 Kode boleh digunakan, diubah, dan dibagikan untuk keperluan belajar dan mengajar
 dengan menyebutkan sumbernya.
+
+## Presentasi per bab
+
+Folder `presentasi/` berisi 15 berkas PowerPoint (`Bab-NN-<judul>.pptx`), satu untuk setiap bab,
+untuk mengajar, seminar, atau belajar mandiri. Isinya diambil dari buku: peta bab, konsep dengan
+gambar asli, rumus beserta keterangannya, contoh soal, kaitan dengan sistem informasi, rangkuman,
+dan latihan. Penjelasan lengkap setiap slide ada di catatan pembicara (speaker notes).

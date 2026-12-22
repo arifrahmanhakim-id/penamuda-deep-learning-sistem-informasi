@@ -76,6 +76,11 @@ nomor bab. Semua data sintetis dan sengaja dibuat kecil agar dapat dilatih di la
 | `bab-15_pelanggan.csv` | `bab-15-proyek-churn/` | 20000 baris; kolom: lama_bulan,transaksi_3bln,belanja_juta,hari_terakhir,keluhan,pakai_voucer,aplikasi,wilayah,berhenti |
 | `bab-15_uji_peluang.csv` | `bab-15-proyek-churn/` | 4000 baris; kolom: lama_bulan,transaksi_3bln,belanja_juta,hari_terakhir,keluhan,pakai_voucer,aplikasi,wilayah,berhenti,peluang |
 
+## Pendamping Pembaca
+
+`Pendamping-Pembaca.pdf` berisi tanya jawab, proyek mandiri, dan uji pemahaman untuk setiap bab. Kunci
+jawaban tidak dipublikasikan; pengajar dapat memintanya kepada penulis melalui penerbit.
+
 ## Lisensi
 
 Kode boleh digunakan, diubah, dan dibagikan untuk keperluan belajar dan mengajar
@@ -84,6 +89,7 @@ dengan menyebutkan sumbernya.
 ## Presentasi per bab
 
 Folder `presentasi/` berisi `00-Tentang-Buku.pptx` (pengenalan buku) dan 15 berkas PowerPoint (`Bab-NN-<judul>.pptx`), satu untuk setiap bab,
-untuk mengajar, seminar, atau belajar mandiri. Isinya diambil dari buku: peta bab, konsep dengan
-gambar asli, rumus beserta keterangannya, contoh soal, kaitan dengan sistem informasi, rangkuman,
-dan latihan. Penjelasan lengkap setiap slide ada di catatan pembicara (speaker notes).
+untuk mengajar, seminar, atau belajar mandiri. Setiap berkas mengikuti urutan buku: konsep, rumus beserta keterangannya,
+contoh perhitungan langkah demi langkah, tabel, kode program, gambar dan keluaran asli, contoh soal dan pembahasannya,
+rangkuman, diskusi, praktik mandiri, uji pemahaman (tanpa kunci), dan latihan. Setiap subbab menjadi satu bagian (*section*)
+sehingga pengajar mudah memilih slide yang dipakai. Penjelasan ada di catatan pembicara (*speaker notes*).

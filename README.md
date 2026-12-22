@@ -1,6 +1,6 @@
 # Kode Sumber — *Deep Learning untuk Sistem Informasi*
 
-Pendamping buku **Deep Learning untuk Sistem Informasi** karya **Arif Rahman Hakim** dan **Nur Ichsan Utama**.
+Pendamping buku **Deep Learning untuk Sistem Informasi** karya **Arif Rahman Hakim dan Nur Ichsan Utama**.
 
 Semua kode di buku tersedia di sini, sehingga Anda dapat **menjalankan setiap
 contoh dan mencocokkan angkanya dengan buku tanpa mengetik ulang**. Kode diuji dengan
